@@ -1,16 +1,18 @@
-## Hi there 👋
+# Olá, eu sou o Weidson Guilherme! 👋
 
-<!--
-**weidsonguilherme/weidsonguilherme** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Sou um desenvolvedor focado em **Java** e no ecossistema **Spring Boot**. Recentemente, venho dedicando meu tempo ao desenvolvimento de APIs RESTful, explorando persistência de dados e boas práticas de arquitetura.
 
-Here are some ideas to get you started:
+### 🛠️ No que estou trabalhando agora?
+- Aprimorando meus conhecimentos em **Spring Data JPA** e **H2 Database**.
+- Construindo sistemas de gestão com relacionamentos complexos entre entidades.
+- Aprendendo sobre segurança de APIs e documentação com Swagger.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🚀 Tecnologias e Ferramentas
+- **Linguagens:** Java (25)
+- **Frameworks:** Spring Boot, Hibernate
+- **Banco de Dados:** H2, MySQL
+- **Ferramentas:** IntelliJ IDEA, Git, GitHub, Postman
+
+### 📫 Como me encontrar
+- [LinkedIn](https://www.linkedin.com/in/weidson-guilherme-dev)
+- [Meu Portfólio](https://github.com/weidsonguilherme)
